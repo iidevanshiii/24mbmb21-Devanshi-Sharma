@@ -1,0 +1,21 @@
+restaurant_id,restaurant_name,cuisine_type,location
+R001,Paradise Biryani,Biryani,Secunderabad
+R002,Chutneys,South Indian,Banjara Hills
+R003,Ohri’s Eatmor,North Indian,Abids
+R004,Shah Ghouse,Mughlai,Tolichowki
+R005,Karachi Bakery,Bakery,Himayatnagar
+R006,Minerva Coffee Shop,South Indian,Jubilee Hills
+R007,Hotel Shadab,Hyderabadi,Charminar
+R008,Bawarchi,Biryani,RTC Cross Roads
+R009,Cafe Bahar,Mughlai,Basheer Bagh
+R010,Govind Dosa,South Indian,Nampally
+R011,Mehfil,Biryani,Attapur
+R012,Ulavacharu,Andhra,Jubilee Hills
+R013,Sarvi,Hyderabadi,Banjara Hills
+R014,Almond House,Sweets,Madhapur
+R015,Pista House,Haleem,Charminar
+R016,Cafe Niloufer,Bakery,Lakdikapul
+R017,AB’s Absolute Barbecues,Barbecue,Gachibowli
+R018,Tatva,Vegetarian,Jubilee Hills
+R019,Exotica,North Indian,Banjara Hills
+R020,Barbeque Nation,Grill,Hitech City

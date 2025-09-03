@@ -1,0 +1,101 @@
+order_id,customer_id,restaurant_id,order_datetime,items_ordered,total_amount,delivery_time_mins,delivery_status
+O001,C020,R003,2025-08-30 20:58:05,Paratha,431,33,Delivered
+O002,C038,R014,2025-08-08 11:28:29,Rasgulla,366,27,Cancelled
+O003,C027,R017,2025-08-25 03:32:20,Paneer Butter Masala,477,52,Cancelled
+O004,C005,R020,2025-08-24 09:27:03,"Coffee, Samosa, Butter Naan",346,47,Delivered
+O005,C009,R006,2025-08-16 00:30:57,"Sprite, Chicken 65, Haleem",365,60,Cancelled
+O006,C006,R007,2025-08-22 14:52:44,"Veg Biryani, Butter Naan, Tea",420,52,Delivered
+O007,C013,R005,2025-08-15 23:27:18,"Plum Cake, Uttapam, Butter Naan",259,42,Cancelled
+O008,C049,R018,2025-08-09 09:03:30,Pastry,644,32,Cancelled
+O009,C021,R001,2025-08-13 02:47:39,Uttapam,651,20,Delivered
+O010,C022,R012,2025-08-04 18:30:43,Paneer Tikka,393,47,Delivered
+O011,C006,R006,2025-08-24 11:53:12,"Tea, Haleem",687,41,Cancelled
+O012,C031,R017,2025-08-05 08:54:37,Paratha,659,30,Delivered
+O013,C007,R005,2025-08-16 14:39:18,"Sprite, Paneer Tikka, Veg Biryani",267,35,Delivered
+O014,C003,R010,2025-08-25 12:36:25,"Idli, Butter Naan, Paneer Tikka",394,53,Delivered
+O015,C014,R009,2025-08-29 08:44:23,"Dosa, Ice Cream, Paneer Butter Masala",538,37,Delivered
+O016,C023,R011,2025-08-12 21:11:25,"Tea, Butter Naan",671,41,Delivered
+O017,C007,R008,2025-08-10 23:56:29,"Idli, Paratha",766,57,Cancelled
+O018,C038,R009,2025-08-28 07:25:23,"Haleem, Fish Curry, Chicken 65",593,21,Delivered
+O019,C039,R002,2025-08-27 21:14:59,"Coffee, Chicken 65",628,49,Cancelled
+O020,C004,R008,2025-08-21 12:28:05,"Vada, Pastry",796,31,Cancelled
+O021,C034,R020,2025-08-16 17:24:29,Sprite,683,51,Delivered
+O022,C005,R019,2025-08-22 14:03:20,"Samosa, Uttapam",190,28,Delivered
+O023,C050,R004,2025-08-15 06:50:27,Tandoori Chicken,529,29,Cancelled
+O024,C002,R005,2025-08-29 00:01:21,Paratha,167,43,Cancelled
+O025,C044,R006,2025-08-23 22:18:42,Veg Biryani,773,26,Delivered
+O026,C031,R009,2025-08-21 05:16:48,"Haleem, Tea",235,42,Cancelled
+O027,C042,R001,2025-08-31 03:23:43,"Rasgulla, Sprite, Butter Naan",703,39,Cancelled
+O028,C050,R012,2025-08-23 02:59:09,Tea,267,50,Delivered
+O029,C009,R010,2025-08-25 07:21:13,"Sprite, Paneer Butter Masala",269,58,Cancelled
+O030,C033,R014,2025-08-06 18:32:24,Paneer Butter Masala,223,35,Delivered
+O031,C013,R013,2025-08-05 14:44:30,Chicken 65,274,31,Delivered
+O032,C021,R017,2025-09-03 10:11:27,"Mutton Biryani, Pastry, Plum Cake",604,43,Delivered
+O033,C034,R014,2025-08-24 16:01:29,"Plum Cake, Masala Dosa, Coffee",529,49,Cancelled
+O034,C023,R018,2025-08-07 10:58:30,"Paneer Butter Masala, Pastry",254,40,Delivered
+O035,C030,R013,2025-08-15 15:17:51,"Chicken 65, Haleem, Ice Cream",388,49,Cancelled
+O036,C014,R003,2025-08-28 14:44:08,"Plum Cake, Butter Naan, Pastry",596,51,Cancelled
+O037,C010,R013,2025-08-09 07:26:00,"Samosa, Paneer Butter Masala, Vada",485,48,Cancelled
+O038,C005,R004,2025-08-15 05:46:18,"Paneer Tikka, Mutton Biryani, Chicken Biryani",663,38,Cancelled
+O039,C016,R013,2025-08-18 13:22:10,"Vada, Fish Curry, Paneer Tikka",302,39,Cancelled
+O040,C013,R018,2025-08-31 23:23:15,"Tandoori Chicken, Sprite, Plum Cake",463,40,Cancelled
+O041,C030,R013,2025-09-03 09:00:16,"Veg Biryani, Uttapam, Samosa",516,30,Delivered
+O042,C050,R020,2025-08-29 12:20:33,"Ice Cream, Coke, Haleem",486,25,Cancelled
+O043,C038,R015,2025-08-31 08:27:08,"Ice Cream, Dosa, Samosa",195,23,Cancelled
+O044,C040,R008,2025-08-09 23:16:38,"Paneer Butter Masala, Paratha, Coke",690,24,Delivered
+O045,C009,R005,2025-08-10 13:47:26,"Dosa, Coffee",717,46,Cancelled
+O046,C049,R015,2025-08-28 04:21:51,"Plum Cake, Pastry, Butter Naan",347,20,Cancelled
+O047,C019,R004,2025-08-20 04:35:48,"Tandoori Chicken, Dosa",476,50,Delivered
+O048,C048,R015,2025-08-14 21:04:15,"Uttapam, Coke",190,43,Delivered
+O049,C004,R020,2025-08-19 23:31:45,"Rasgulla, Veg Biryani",544,52,Delivered
+O050,C006,R016,2025-08-09 13:34:58,"Ice Cream, Tandoori Chicken",354,41,Cancelled
+O051,C022,R019,2025-08-22 17:15:16,Fish Curry,567,27,Delivered
+O052,C035,R019,2025-08-16 01:32:13,Plum Cake,525,28,Delivered
+O053,C024,R004,2025-08-15 10:29:47,"Plum Cake, Chicken Biryani",375,36,Delivered
+O054,C005,R013,2025-08-14 08:53:28,Dosa,243,22,Delivered
+O055,C007,R013,2025-08-27 22:22:46,"Tea, Coke",651,47,Delivered
+O056,C019,R015,2025-08-18 18:32:43,Puri Bhaji,674,60,Delivered
+O057,C037,R012,2025-08-26 03:43:30,Veg Biryani,159,41,Delivered
+O058,C035,R005,2025-08-31 09:43:07,Pastry,233,35,Delivered
+O059,C036,R005,2025-08-22 02:57:52,Vada,674,60,Delivered
+O060,C004,R003,2025-08-24 22:15:55,"Fish Curry, Tandoori Chicken, Veg Biryani",256,55,Delivered
+O061,C030,R017,2025-08-24 20:45:45,"Gulab Jamun, Vada",767,41,Cancelled
+O062,C019,R004,2025-08-14 10:58:43,"Dosa, Uttapam",314,42,Delivered
+O063,C033,R012,2025-08-15 00:54:37,"Butter Naan, Gulab Jamun",452,34,Cancelled
+O064,C008,R008,2025-08-08 22:13:51,"Paneer Tikka, Dosa, Tea",375,42,Delivered
+O065,C013,R010,2025-08-14 19:34:21,"Vada, Tandoori Chicken, Gulab Jamun",676,46,Cancelled
+O066,C006,R005,2025-08-30 09:31:24,Tea,708,22,Delivered
+O067,C010,R001,2025-08-25 02:14:00,"Chicken 65, Dosa, Coke",461,26,Cancelled
+O068,C011,R004,2025-08-19 00:28:44,"Paneer Tikka, Coke, Paneer Butter Masala",559,40,Delivered
+O069,C013,R016,2025-08-04 15:15:43,"Dosa, Idli, Fish Curry",262,32,Delivered
+O070,C039,R005,2025-08-28 19:15:56,Rasgulla,392,28,Delivered
+O071,C010,R008,2025-08-13 23:48:56,"Vada, Pastry, Masala Dosa",211,41,Delivered
+O072,C001,R003,2025-08-10 18:04:07,Chicken Biryani,565,60,Cancelled
+O073,C029,R010,2025-08-17 11:02:41,"Butter Naan, Tandoori Chicken",295,44,Cancelled
+O074,C007,R011,2025-08-10 12:03:51,Dosa,546,20,Cancelled
+O075,C049,R014,2025-09-03 00:38:33,Uttapam,701,27,Cancelled
+O076,C050,R007,2025-08-30 18:18:55,Butter Naan,173,33,Cancelled
+O077,C022,R012,2025-08-22 16:41:27,Haleem,366,21,Delivered
+O078,C044,R013,2025-09-03 00:09:07,"Coke, Vada, Fish Curry",370,22,Cancelled
+O079,C049,R009,2025-08-26 23:15:49,"Samosa, Chicken 65",742,42,Delivered
+O080,C033,R018,2025-08-20 13:55:45,"Puri Bhaji, Rasgulla, Plum Cake",779,33,Delivered
+O081,C008,R020,2025-08-04 21:16:30,Paratha,255,53,Cancelled
+O082,C005,R015,2025-08-06 13:40:41,"Rasgulla, Sprite, Gulab Jamun",800,47,Delivered
+O083,C011,R003,2025-08-08 19:22:01,Paratha,236,51,Delivered
+O084,C024,R008,2025-08-04 18:22:59,Veg Biryani,513,59,Delivered
+O085,C045,R018,2025-08-24 02:13:11,Coffee,435,57,Cancelled
+O086,C029,R009,2025-08-17 07:37:06,Dosa,216,53,Cancelled
+O087,C047,R010,2025-08-18 07:27:59,"Paneer Tikka, Idli",503,48,Cancelled
+O088,C009,R015,2025-08-20 09:12:33,"Uttapam, Samosa",396,48,Cancelled
+O089,C045,R009,2025-08-30 03:20:41,Rasgulla,379,26,Delivered
+O090,C022,R003,2025-08-15 19:55:31,"Fish Curry, Ice Cream, Coffee",457,54,Delivered
+O091,C039,R010,2025-08-16 20:45:55,Samosa,170,21,Delivered
+O092,C014,R020,2025-08-14 11:33:22,Dosa,319,54,Delivered
+O093,C004,R003,2025-08-25 11:27:57,"Idli, Haleem, Paneer Tikka",580,30,Delivered
+O094,C047,R009,2025-08-17 14:15:26,"Rasgulla, Masala Dosa, Fish Curry",659,31,Cancelled
+O095,C049,R009,2025-08-10 16:01:50,"Paneer Tikka, Chicken 65, Mutton Biryani",390,22,Cancelled
+O096,C005,R004,2025-08-26 00:04:03,"Uttapam, Gulab Jamun",795,60,Delivered
+O097,C002,R015,2025-08-26 07:10:44,"Plum Cake, Chicken Biryani, Chicken 65",287,31,Cancelled
+O098,C016,R014,2025-08-24 15:32:06,"Sprite, Pastry, Veg Biryani",759,23,Cancelled
+O099,C020,R014,2025-08-22 18:50:57,"Rasgulla, Butter Naan",252,48,Delivered
+O100,C034,R016,2025-08-25 20:46:40,Haleem,499,55,Delivered
